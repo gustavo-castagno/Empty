@@ -1,0 +1,14 @@
+#testgit
+/*
+
+!.gitignore
+!.gitmodules
+
+!README.md
+
+!/tracked-folder
+/tracked-folder/*
+
+!/tracked-folder/tracked-subfolder
+/tracked-folder/tracked-subfolder/*
+!/tracked-folder/tracked-subfolder/tracked-file.txt
